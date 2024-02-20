@@ -1,0 +1,1 @@
+Check out the [Wiki page](https://github.com/TaitoUnited/react-native-template/tree/dev/docs).
